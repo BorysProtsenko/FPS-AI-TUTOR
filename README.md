@@ -18,4 +18,3 @@ An AI-powered tutoring system specialized in analyzing First Person Shooter game
 ## Current Status
 
 Skeleton only — no functionality yet
-
